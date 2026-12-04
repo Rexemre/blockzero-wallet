@@ -1,57 +1,46 @@
-# BLOCK ZERO · Wallet
+# Block Zero Wallet — crypto wallet for Windows, Linux and macOS with built-in CPU mining
 
-Documentation hub for the Block Zero GUI wallet.
+[![Latest release](https://img.shields.io/github/v/release/Rexemre/blockzero-core?include_prereleases&label=wallet)](https://github.com/Rexemre/blockzero-core/releases/latest)
+[![Discord](https://img.shields.io/badge/chat-Discord-5865F2)](https://discord.gg/FbJzrwAU2W)
 
-**👉 Full guide: [How to Use the Wallet](https://github.com/Rexemre/blockzero-docs/blob/main/how-to-use-wallet.md)**
+Quick reference for the **Block Zero (BLOZ)** desktop wallet: hold BLOZ at a `bz1…` address, send and receive, and **mine BLOZ with your CPU** from the *Mining* tab. The wallet is the full Bitcoin Core based node with a Qt interface, so you verify the chain yourself.
 
-| | |
-|---|---|
-| **Download** | https://github.com/Rexemre/blockzero-core/releases/latest |
-| **Then mine** | [How to Mine BLOZ](https://github.com/Rexemre/blockzero-docs/blob/main/how-to-mine.md) |
-| **Help** | [FAQ](https://github.com/Rexemre/blockzero-docs/blob/main/faq.md) · [Discord](https://discord.gg/FbJzrwAU2W) |
-| **What's new** | v1.0.0-rc38: fresh wallets can send right away, smallest unit is called *rex* · [CHANGELOG](https://github.com/Rexemre/blockzero-docs/blob/main/CHANGELOG.md) |
+The code lives in [blockzero-core](https://github.com/Rexemre/blockzero-core); this repo holds the short user guide.
 
----
+## Quick start
 
-## Quick reference
+1. **Download** the [latest release](https://github.com/Rexemre/blockzero-core/releases/latest) and install it.
+2. **Mine:** open the **Mining** tab (Alt+5) and press **Start mining**. Payouts arrive in this same wallet.
 
-| Step | Action |
-|------|--------|
-| **Windows** | Download `blockzero-windows-x64-setup.exe` → run it (one-click installer; the zip still works) |
-| **macOS** | `curl -fsSL …/install-macos.sh \| bash` → open `Block Zero.app` |
-| **Get address** | **Receive** tab → copy `bz1q…` |
-| **Prune or full?** | **Prune** for most users (saves disk) |
-| **Backup** | **File → Backup Wallet** + **Settings → Encrypt Wallet** |
+| OS | What to download |
+|----|------------------|
+| Windows | `blockzero-windows-x64-setup.exe` (one-click installer; the `.zip` also works, extract it first) |
+| Linux | `.AppImage` (x64 or arm64) or `.tar.gz` |
+| macOS (Apple Silicon) | `macos-arm64.tar.gz`, or `curl -fsSL https://raw.githubusercontent.com/Rexemre/blockzero-ops/main/scripts/mainnet/install-macos.sh \| bash` |
 
-One-line macOS install:
+Full walkthrough: **[How to use the wallet](https://github.com/Rexemre/blockzero-docs/blob/main/how-to-use-wallet.md)**. Prefer a pool miner or solo mining? See [How to mine BLOZ](https://github.com/Rexemre/blockzero-docs/blob/main/how-to-mine.md).
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/Rexemre/blockzero-ops/main/scripts/mainnet/install-macos.sh | bash
-open "$HOME/Applications/Block Zero.app"
-```
+## Essentials
 
----
+| Topic | Tip |
+|-------|-----|
+| Get an address | **Receive** tab → copy `bz1q…` |
+| Prune or full node | Prune suits most users and saves disk space |
+| Backup | **File → Backup Wallet**, and **Settings → Encrypt Wallet**. Never share your keys or seed. |
+| Smallest unit | **rex** (1 BLOZ = 100,000,000 rex) |
+| Updates | **Help → Check for updates** |
+| Convert to wBLOZ (BSC) | [bridge.bloz.org](https://bridge.bloz.org) |
 
 ## Troubleshooting
 
 | Problem | Fix |
 |---------|-----|
 | macOS "damaged" | [FAQ](https://github.com/Rexemre/blockzero-docs/blob/main/faq.md#macos-block-zero-is-damaged-and-cant-be-opened) |
-| Windows DLL error | Extract zip first |
-| Prune / txindex | Remove `txindex` from `bitcoin.conf` |
-| 0 peers | Add `addnode=217.160.46.61:8210` |
+| Windows DLL error | Extract the zip first, or use the installer |
+| Prune / txindex error | Remove `txindex` from `bitcoin.conf` (newer builds fix it automatically) |
+| 0 peers | Add `addnode=217.160.46.61:8210` to `bitcoin.conf` |
 
-Full troubleshooting: [how-to-use-wallet.md § 9](https://github.com/Rexemre/blockzero-docs/blob/main/how-to-use-wallet.md#9-troubleshooting)
-
----
-
-## Status
-
-The wallet ships inside [blockzero-core](https://github.com/Rexemre/blockzero-core) (`bitcoin-qt`, branded **Block Zero**). This repo holds user-facing guides only — the code lives in blockzero-core.
-
-A standalone mobile wallet may land here later.
-
----
+More: [troubleshooting](https://github.com/Rexemre/blockzero-docs/blob/main/how-to-use-wallet.md#9-troubleshooting).
 
 ## Links
 
@@ -60,5 +49,8 @@ A standalone mobile wallet may land here later.
 | Website | https://bloz.org |
 | Pool | https://pool.bloz.org |
 | Explorer | https://explorer.bloz.org |
+| Bridge | https://bridge.bloz.org |
 | All docs | [blockzero-docs](https://github.com/Rexemre/blockzero-docs) |
-| Official links | [official-links.md](https://github.com/Rexemre/blockzero-docs/blob/main/official-links.md) |
+| Chat | [Discord](https://discord.gg/FbJzrwAU2W) · [Telegram](https://t.me/+OQfWSKdVG8k3ZWRk) |
+
+*Not financial advice. Keep your own backups.*
